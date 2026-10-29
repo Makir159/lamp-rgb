@@ -1,0 +1,2869 @@
+﻿[
+  {
+    "type": 5,
+    "name": "ROYUAN Akko Keyboard",
+    "vendor": "Epomaker",
+    "description": "ROYUAN Akko Keyboard",
+    "version": "",
+    "serial": "",
+    "location": "HID: \\\\?\\HID#VID_3151&PID_4010&MI_02#8&1df83b1b&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+    "activeMode": 0,
+    "modes": [
+      {
+        "name": "Off",
+        "value": 0,
+        "flags": 0,
+        "speedMin": 0,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 0,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 0,
+        "brightness": 0,
+        "direction": 0,
+        "colorMode": 0,
+        "colors": []
+      },
+      {
+        "name": "Direct",
+        "value": 1,
+        "flags": 176,
+        "speedMin": 0,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 0,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 3,
+        "colors": []
+      },
+      {
+        "name": "Breathing",
+        "value": 2,
+        "flags": 49,
+        "speedMin": 0,
+        "speedMax": 5,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 4,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 1,
+        "colors": []
+      },
+      {
+        "name": "Spectrum Cycle",
+        "value": 3,
+        "flags": 17,
+        "speedMin": 0,
+        "speedMax": 4,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 4,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 0,
+        "colors": []
+      },
+      {
+        "name": "Drift",
+        "value": 4,
+        "flags": 183,
+        "speedMin": 0,
+        "speedMax": 5,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 4,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 3,
+        "colors": []
+      },
+      {
+        "name": "Waves ripple",
+        "value": 5,
+        "flags": 176,
+        "speedMin": 0,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 0,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 3,
+        "colors": []
+      },
+      {
+        "name": "Stars twinkle",
+        "value": 6,
+        "flags": 177,
+        "speedMin": 0,
+        "speedMax": 5,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 4,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 3,
+        "colors": []
+      },
+      {
+        "name": "Steady stream",
+        "value": 7,
+        "flags": 179,
+        "speedMin": 0,
+        "speedMax": 5,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 4,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 3,
+        "colors": []
+      },
+      {
+        "name": "Reactive",
+        "value": 8,
+        "flags": 689,
+        "speedMin": 0,
+        "speedMax": 5,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 4,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 3,
+        "colors": []
+      },
+      {
+        "name": "Peaks rising one after another",
+        "value": 9,
+        "flags": 689,
+        "speedMin": 0,
+        "speedMax": 5,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 4,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 3,
+        "colors": []
+      },
+      {
+        "name": "Sine wave",
+        "value": 10,
+        "flags": 689,
+        "speedMin": 0,
+        "speedMax": 5,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 4,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 3,
+        "colors": []
+      },
+      {
+        "name": "Caispring Surging",
+        "value": 11,
+        "flags": 691,
+        "speedMin": 0,
+        "speedMax": 5,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 4,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 3,
+        "colors": []
+      },
+      {
+        "name": "Flowers blooming",
+        "value": 12,
+        "flags": 691,
+        "speedMin": 0,
+        "speedMax": 5,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 4,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 3,
+        "colors": []
+      },
+      {
+        "name": "Laser",
+        "value": 14,
+        "flags": 689,
+        "speedMin": 0,
+        "speedMax": 5,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 4,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 3,
+        "colors": []
+      },
+      {
+        "name": "Peak turn",
+        "value": 15,
+        "flags": 691,
+        "speedMin": 0,
+        "speedMax": 4,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 4,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 3,
+        "colors": []
+      },
+      {
+        "name": "Inclined Rain",
+        "value": 16,
+        "flags": 689,
+        "speedMin": 0,
+        "speedMax": 5,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 4,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 3,
+        "colors": []
+      },
+      {
+        "name": "Snow",
+        "value": 17,
+        "flags": 689,
+        "speedMin": 0,
+        "speedMax": 4,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 4,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 3,
+        "colors": []
+      },
+      {
+        "name": "Meteor",
+        "value": 18,
+        "flags": 689,
+        "speedMin": 0,
+        "speedMax": 4,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 4,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 3,
+        "colors": []
+      },
+      {
+        "name": "Through the snow (non trace)",
+        "value": 19,
+        "flags": 689,
+        "speedMin": 0,
+        "speedMax": 4,
+        "brightnessMin": 0,
+        "brightnessMax": 4,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 4,
+        "brightness": 4,
+        "direction": 0,
+        "colorMode": 3,
+        "colors": []
+      }
+    ],
+    "zones": [
+      {
+        "name": "Keyboard",
+        "type": 0,
+        "ledsMin": 1,
+        "ledsMax": 1,
+        "ledsCount": 1,
+        "segments": [],
+        "flags": 0,
+        "index": 0
+      }
+    ],
+    "leds": [
+      {
+        "name": "Keyboard LEDs",
+        "value": 0
+      }
+    ],
+    "colors": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "ledDisplayNames": [],
+    "flags": 1,
+    "index": 0
+  },
+  {
+    "type": 0,
+    "name": "ASRock B760M Pro RS",
+    "vendor": "ASRock",
+    "description": "ASRock Polychrome USB Device",
+    "version": "",
+    "serial": "",
+    "location": "HID: \\\\?\\HID#VID_26CE&PID_01A2#6&113d5874&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+    "activeMode": 12,
+    "modes": [
+      {
+        "name": "Off",
+        "value": 0,
+        "flags": 0,
+        "speedMin": 0,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 0,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 0,
+        "brightness": 0,
+        "direction": 0,
+        "colorMode": 0,
+        "colors": []
+      },
+      {
+        "name": "Static",
+        "value": 1,
+        "flags": 32,
+        "speedMin": 0,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 0,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 0,
+        "brightness": 0,
+        "direction": 0,
+        "colorMode": 1,
+        "colors": []
+      },
+      {
+        "name": "Breathing",
+        "value": 2,
+        "flags": 33,
+        "speedMin": 255,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 0,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 224,
+        "brightness": 0,
+        "direction": 0,
+        "colorMode": 1,
+        "colors": []
+      },
+      {
+        "name": "Strobe",
+        "value": 3,
+        "flags": 33,
+        "speedMin": 255,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 0,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 224,
+        "brightness": 0,
+        "direction": 0,
+        "colorMode": 1,
+        "colors": []
+      },
+      {
+        "name": "Spectrum Cycle",
+        "value": 4,
+        "flags": 1,
+        "speedMin": 255,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 0,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 224,
+        "brightness": 0,
+        "direction": 0,
+        "colorMode": 0,
+        "colors": []
+      },
+      {
+        "name": "Random",
+        "value": 5,
+        "flags": 1,
+        "speedMin": 255,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 0,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 224,
+        "brightness": 0,
+        "direction": 0,
+        "colorMode": 0,
+        "colors": []
+      },
+      {
+        "name": "Music",
+        "value": 5,
+        "flags": 16,
+        "speedMin": 255,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 0,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 224,
+        "brightness": 0,
+        "direction": 0,
+        "colorMode": 0,
+        "colors": []
+      },
+      {
+        "name": "Wave",
+        "value": 7,
+        "flags": 1,
+        "speedMin": 255,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 0,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 224,
+        "brightness": 0,
+        "direction": 0,
+        "colorMode": 0,
+        "colors": []
+      },
+      {
+        "name": "Spring",
+        "value": 8,
+        "flags": 1,
+        "speedMin": 255,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 0,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 224,
+        "brightness": 0,
+        "direction": 0,
+        "colorMode": 0,
+        "colors": []
+      },
+      {
+        "name": "Stack",
+        "value": 9,
+        "flags": 1,
+        "speedMin": 255,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 0,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 224,
+        "brightness": 0,
+        "direction": 0,
+        "colorMode": 0,
+        "colors": []
+      },
+      {
+        "name": "Cram",
+        "value": 10,
+        "flags": 1,
+        "speedMin": 255,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 0,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 224,
+        "brightness": 0,
+        "direction": 0,
+        "colorMode": 0,
+        "colors": []
+      },
+      {
+        "name": "Scan",
+        "value": 11,
+        "flags": 1,
+        "speedMin": 255,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 0,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 224,
+        "brightness": 0,
+        "direction": 0,
+        "colorMode": 0,
+        "colors": []
+      },
+      {
+        "name": "Neon",
+        "value": 12,
+        "flags": 0,
+        "speedMin": 0,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 0,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 0,
+        "brightness": 0,
+        "direction": 0,
+        "colorMode": 0,
+        "colors": []
+      },
+      {
+        "name": "Water",
+        "value": 13,
+        "flags": 1,
+        "speedMin": 255,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 0,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 224,
+        "brightness": 0,
+        "direction": 0,
+        "colorMode": 0,
+        "colors": []
+      },
+      {
+        "name": "Rainbow",
+        "value": 14,
+        "flags": 1,
+        "speedMin": 255,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 0,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 224,
+        "brightness": 0,
+        "direction": 0,
+        "colorMode": 0,
+        "colors": []
+      },
+      {
+        "name": "Direct",
+        "value": 15,
+        "flags": 32,
+        "speedMin": 0,
+        "speedMax": 0,
+        "brightnessMin": 0,
+        "brightnessMax": 0,
+        "colorsMin": 0,
+        "colorsMax": 0,
+        "speed": 0,
+        "brightness": 0,
+        "direction": 0,
+        "colorMode": 1,
+        "colors": []
+      }
+    ],
+    "zones": [
+      {
+        "name": "RGB LED 1 Header",
+        "type": 1,
+        "ledsMin": 1,
+        "ledsMax": 1,
+        "ledsCount": 1,
+        "segments": [],
+        "flags": 0,
+        "index": 0
+      },
+      {
+        "name": "Addressable Header 1",
+        "type": 1,
+        "ledsMin": 0,
+        "ledsMax": 100,
+        "ledsCount": 80,
+        "segments": [],
+        "flags": 62,
+        "index": 1
+      },
+      {
+        "name": "Addressable Header 2",
+        "type": 1,
+        "ledsMin": 0,
+        "ledsMax": 100,
+        "ledsCount": 80,
+        "segments": [],
+        "flags": 62,
+        "index": 2
+      },
+      {
+        "name": "PCB",
+        "type": 1,
+        "ledsMin": 3,
+        "ledsMax": 3,
+        "ledsCount": 3,
+        "segments": [],
+        "flags": 0,
+        "index": 3
+      },
+      {
+        "name": "Addressable Header 3/Audio",
+        "type": 1,
+        "ledsMin": 0,
+        "ledsMax": 100,
+        "ledsCount": 80,
+        "segments": [],
+        "flags": 62,
+        "index": 4
+      }
+    ],
+    "leds": [
+      {
+        "name": "RGB LED 1 Header, LED 1",
+        "value": 0
+      },
+      {
+        "name": "Addressable Header 1, LED 1",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 2",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 3",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 4",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 5",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 6",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 7",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 8",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 9",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 10",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 11",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 12",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 13",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 14",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 15",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 16",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 17",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 18",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 19",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 20",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 21",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 22",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 23",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 24",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 25",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 26",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 27",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 28",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 29",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 30",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 31",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 32",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 33",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 34",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 35",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 36",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 37",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 38",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 39",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 40",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 41",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 42",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 43",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 44",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 45",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 46",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 47",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 48",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 49",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 50",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 51",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 52",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 53",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 54",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 55",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 56",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 57",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 58",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 59",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 60",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 61",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 62",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 63",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 64",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 65",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 66",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 67",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 68",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 69",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 70",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 71",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 72",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 73",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 74",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 75",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 76",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 77",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 78",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 79",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 1, LED 80",
+        "value": 1
+      },
+      {
+        "name": "Addressable Header 2, LED 1",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 2",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 3",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 4",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 5",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 6",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 7",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 8",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 9",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 10",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 11",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 12",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 13",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 14",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 15",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 16",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 17",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 18",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 19",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 20",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 21",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 22",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 23",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 24",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 25",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 26",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 27",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 28",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 29",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 30",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 31",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 32",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 33",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 34",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 35",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 36",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 37",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 38",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 39",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 40",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 41",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 42",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 43",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 44",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 45",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 46",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 47",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 48",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 49",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 50",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 51",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 52",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 53",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 54",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 55",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 56",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 57",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 58",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 59",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 60",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 61",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 62",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 63",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 64",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 65",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 66",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 67",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 68",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 69",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 70",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 71",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 72",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 73",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 74",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 75",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 76",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 77",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 78",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 79",
+        "value": 2
+      },
+      {
+        "name": "Addressable Header 2, LED 80",
+        "value": 2
+      },
+      {
+        "name": "PCB, LED 1",
+        "value": 3
+      },
+      {
+        "name": "PCB, LED 2",
+        "value": 3
+      },
+      {
+        "name": "PCB, LED 3",
+        "value": 3
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 1",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 2",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 3",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 4",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 5",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 6",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 7",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 8",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 9",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 10",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 11",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 12",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 13",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 14",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 15",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 16",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 17",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 18",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 19",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 20",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 21",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 22",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 23",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 24",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 25",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 26",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 27",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 28",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 29",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 30",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 31",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 32",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 33",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 34",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 35",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 36",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 37",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 38",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 39",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 40",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 41",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 42",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 43",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 44",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 45",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 46",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 47",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 48",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 49",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 50",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 51",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 52",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 53",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 54",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 55",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 56",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 57",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 58",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 59",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 60",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 61",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 62",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 63",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 64",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 65",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 66",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 67",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 68",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 69",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 70",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 71",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 72",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 73",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 74",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 75",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 76",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 77",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 78",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 79",
+        "value": 4
+      },
+      {
+        "name": "Addressable Header 3/Audio, LED 80",
+        "value": 4
+      }
+    ],
+    "colors": [
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ],
+      [
+        255,
+        5,
+        0
+      ]
+    ],
+    "ledDisplayNames": [],
+    "flags": 1,
+    "index": 1
+  }
+]

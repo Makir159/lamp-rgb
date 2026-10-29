@@ -1,0 +1,20 @@
+Протокол SDK: 5
+Контроллеров: 2
+
+[0] ROYUAN Akko Keyboard
+    производитель: Epomaker
+    описание:     ROYUAN Akko Keyboard
+    зон: 1, LED: 1, режимов: 19
+    активный режим: Direct
+    зоны: Keyboard(1)
+    режимы: Off, Direct, Breathing, Spectrum Cycle, Drift, Waves ripple, Stars twinkle, Steady stream, Reactive, Peaks rising one after another, Sine wave, Caispring Surging, Flowers blooming, Laser, Peak turn, Inclined Rain, Snow, Meteor, Through the snow (non trace)
+    скорости: Breathing:0-5, Spectrum Cycle:0-4, Drift:0-5, Stars twinkle:0-5, Steady stream:0-5, Reactive:0-5, Peaks rising one after another:0-5, Sine wave:0-5, Caispring Surging:0-5, Flowers blooming:0-5, Laser:0-5, Peak turn:0-4, Inclined Rain:0-5, Snow:0-4, Meteor:0-4, Through the snow (non trace):0-4
+
+[1] ASRock B760M Pro RS
+    производитель: ASRock
+    описание:     ASRock Polychrome USB Device
+    зон: 5, LED: 244, режимов: 16
+    активный режим: Strobe
+    зоны: RGB LED 1 Header(1), Addressable Header 1(80), Addressable Header 2(80), PCB(3), Addressable Header 3/Audio(80)
+    режимы: Off, Static, Breathing, Strobe, Spectrum Cycle, Random, Music, Wave, Spring, Stack, Cram, Scan, Neon, Water, Rainbow, Direct
+

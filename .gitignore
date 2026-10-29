@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+out/
+
+# portable OpenRGB (download with: npm run setup)
+vendor/OpenRGB/
+vendor/*.zip
+
+# logs and local settings
+*.log
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# исходный музыкальный трек — в приложении используется только assets/pull.mp3
+/zapiataia-staryi-bog_hAZBChy.mp3

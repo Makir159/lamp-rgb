@@ -1,0 +1,47 @@
+{
+  "name": "lamp-rgb",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Шнур с верёвочкой на верхней границе экрана: дёрни — и RGB-подсветка ПК меняет режим",
+  "main": "src/main/main.js",
+  "author": "local",
+  "license": "MIT",
+  "scripts": {
+    "setup": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/setup-openrgb.ps1",
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "dump": "node scripts/dump-devices.js",
+    "dist": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^45.1.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "local.lamp.rgb",
+    "productName": "LampRGB",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "vendor/OpenRGB/OpenRGB Windows 64-bit",
+        "to": "OpenRGB"
+      }
+    ],
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "icon": "assets/icon.png"
+    },
+    "portable": {
+      "artifactName": "LampRGB-${version}.exe"
+    }
+  }
+}
